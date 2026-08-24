@@ -2,7 +2,7 @@
 
 Bem-vindo ao meu repositório.
 
-33 Sobre mim
+## Sobre mim
 Sou estudante de Analise e Desenvolvimento de Sistemas, tenho 46 anos, dois filhos, busco uma mudança de area de atuação no mercado de trabalho, meu objetivo hoje é chegar ao estado de desenvolvedor Fullstack .
 
 ## Contato
